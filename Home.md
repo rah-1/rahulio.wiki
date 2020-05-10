@@ -1,1 +1,1 @@
-Welcome to the rahulio wiki!
+Welcome to the Rahulio wiki!
